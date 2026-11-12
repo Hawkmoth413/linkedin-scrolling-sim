@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="MicroGameInfo" format=3 uid="uid://8wnjbwdhta7d"]
 
-[ext_resource type="PackedScene" uid="uid://81cojsshd5lf" path="res://micro_games/F26/newgame2/Whateverscene.tscn" id="1_htvyl"]
+[ext_resource type="PackedScene" uid="uid://81cojsshd5lf" path="res://micro_games/F26/linkedinSim/linkedinSim.tscn" id="1_htvyl"]
 [ext_resource type="Script" uid="uid://dciiueikp53p7" path="res://main/micro_game_interface/micro_game_info.gd" id="1_o5yd0"]
 
 [resource]

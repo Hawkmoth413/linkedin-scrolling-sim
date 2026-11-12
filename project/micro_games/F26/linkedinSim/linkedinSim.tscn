@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://81cojsshd5lf"]
+
+[ext_resource type="Script" uid="uid://bg1eopso4yotf" path="res://micro_games/F26/linkedinSim/linkedinSim.gd" id="1_kk02s"]
+
+[node name="Main" type="Node2D" unique_id=1605437700]
+script = ExtResource("1_kk02s")
