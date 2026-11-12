@@ -1,10 +1,12 @@
 extends PanelContainer
 
-@onready var connect_button: Button = $Content/ConnectButton
-@onready var icon: Label = $Content/Icon
-@onready var username: Label = $Content/Name
-@onready var description: Label = $Content/Description
-@export var nameIcon: String = ""
+@onready var connect_button: TextureButton = $Content/ConnectButton
+@onready var icon_label: TextureRect = $Content/Icon
+@onready var name_label: Label = $Content/Name
+@onready var description_label: Label = $Content/Description
+
+@export var username: String = ""
+@export var description: String = ""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
