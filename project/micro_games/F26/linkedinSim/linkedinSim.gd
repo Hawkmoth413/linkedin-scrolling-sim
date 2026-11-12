@@ -15,3 +15,6 @@ func on_win():
 func _unhandled_input(event) -> void:
 	if event.is_action_pressed("space"):
 		trigger_game_won()
+		
+func generate_double_panel() -> void:
+	pass

@@ -4,3 +4,10 @@
 
 [node name="Main" type="Node2D" unique_id=1605437700]
 script = ExtResource("1_kk02s")
+
+[node name="PhoneUI" type="ScrollContainer" parent="." unique_id=899335010]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScrollList" type="VBoxContainer" parent="PhoneUI" unique_id=1455206565]
+layout_mode = 2

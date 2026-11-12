@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://dp3m7tkhp0yfu"]
+
+[ext_resource type="Script" uid="uid://5wm6vn1jheip" path="res://micro_games/F26/linkedinSim/card.gd" id="1_lgsfs"]
+
+[node name="Card" type="PanelContainer" unique_id=275489525]
+z_index = -1
+offset_right = 285.0
+offset_bottom = 282.0
+script = ExtResource("1_lgsfs")
+
+[node name="Banner" type="TextureRect" parent="." unique_id=461186591]
+layout_mode = 2
+
+[node name="Content" type="VBoxContainer" parent="." unique_id=857845137]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Content" unique_id=644203526]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Content" unique_id=83845825]
+layout_mode = 2
+text = "PLACEHOLDER"
+
+[node name="Description" type="Label" parent="Content" unique_id=743775865]
+layout_mode = 2
+text = "placeholder"
+
+[node name="Recommendation" type="Label" parent="Content" unique_id=1801504460]
+layout_mode = 2
+text = "based on your profile"
+
+[node name="ConnectButton" type="TextureButton" parent="Content" unique_id=1316330146]
+layout_mode = 2
+action_mode = 0
+
+[connection signal="pressed" from="Content/ConnectButton" to="." method="_on_connect_button_pressed"]
