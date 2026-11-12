@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MicroGameInfo" format=3 uid="uid://8wnjbwdhta7d"]
+
+[ext_resource type="PackedScene" uid="uid://81cojsshd5lf" path="res://micro_games/F26/newgame2/Whateverscene.tscn" id="1_htvyl"]
+[ext_resource type="Script" uid="uid://dciiueikp53p7" path="res://main/micro_game_interface/micro_game_info.gd" id="1_o5yd0"]
+
+[resource]
+script = ExtResource("1_o5yd0")
+title = "Newgame2"
+authors = "Me"
+description = "something or rather"
+game_scene = ExtResource("1_htvyl")
+metadata/_custom_type_script = "uid://dciiueikp53p7"
