@@ -1,0 +1,12 @@
+[gd_resource type="Theme" format=3 uid="uid://b71o4gdqvi4cv"]
+
+[ext_resource type="FontFile" uid="uid://bvk3qvd2bwg6v" path="res://micro_games/F26/linkedinSim/SourceSans3-VariableFont_wght.ttf" id="1_yrub8"]
+
+[sub_resource type="FontVariation" id="FontVariation_tvfmw"]
+base_font = ExtResource("1_yrub8")
+variation_opentype = {
+2003265652: 500
+}
+
+[resource]
+Label/fonts/font = SubResource("FontVariation_tvfmw")

@@ -1,5 +1,7 @@
 extends PanelContainer
 
+signal button_pressed
+
 @onready var connect_button: TextureButton = $Content/ConnectButton
 @onready var icon_label: TextureRect = $Content/Icon
 @onready var name_label: Label = $Content/Name
@@ -11,7 +13,6 @@ extends PanelContainer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	connect_button.mouse_filter = Control.MOUSE_FILTER_STOP
-	pass # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -21,4 +22,4 @@ func _process(delta: float) -> void:
 
 func _on_connect_button_pressed() -> void:
 	connect_button.disabled = true
-	pass # Replace with function body.
+	button_pressed.emit()

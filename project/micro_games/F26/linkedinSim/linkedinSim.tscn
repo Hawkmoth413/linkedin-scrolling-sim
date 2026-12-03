@@ -2,12 +2,36 @@
 
 [ext_resource type="Script" uid="uid://bg1eopso4yotf" path="res://micro_games/F26/linkedinSim/linkedinSim.gd" id="1_kk02s"]
 
-[node name="Main" type="Node2D" unique_id=1605437700]
+[node name="Main" type="CanvasLayer" unique_id=1425625604]
 script = ExtResource("1_kk02s")
 
 [node name="PhoneUI" type="ScrollContainer" parent="." unique_id=899335010]
-offset_right = 40.0
-offset_bottom = 40.0
+custom_minimum_size = Vector2(400, 500)
+custom_maximum_size = Vector2(400, 500)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="ScrollList" type="VBoxContainer" parent="PhoneUI" unique_id=1455206565]
 layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=395719785]
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -114.0
+offset_top = 30.0
+offset_right = -50.0
+offset_bottom = 23.0
+grow_horizontal = 0
+theme_override_font_sizes/font_size = 48
+text = "Connections: 0"

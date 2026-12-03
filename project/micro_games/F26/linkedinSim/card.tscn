@@ -1,36 +1,73 @@
 [gd_scene format=3 uid="uid://dp3m7tkhp0yfu"]
 
 [ext_resource type="Script" uid="uid://5wm6vn1jheip" path="res://micro_games/F26/linkedinSim/card.gd" id="1_lgsfs"]
+[ext_resource type="Texture2D" uid="uid://cgyp22wak0qcb" path="res://micro_games/F26/linkedinSim/pixil-frame-0(1).png" id="2_j2g1i"]
+[ext_resource type="Texture2D" uid="uid://vivxbkg80kbt" path="res://micro_games/F26/linkedinSim/pixil-frame-0.png" id="3_s36wo"]
+[ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="4_j2g1i"]
+[ext_resource type="Texture2D" uid="uid://30h8b2va8hja" path="res://micro_games/F26/linkedinSim/unpressed.png" id="5_gbpc0"]
+[ext_resource type="Texture2D" uid="uid://b5l8sylg4rccl" path="res://micro_games/F26/linkedinSim/pressed.png" id="6_081lq"]
 
 [node name="Card" type="PanelContainer" unique_id=275489525]
 z_index = -1
-offset_right = 285.0
-offset_bottom = 282.0
+custom_minimum_size = Vector2(198, 270)
+offset_right = 193.0
+offset_bottom = 267.0
 script = ExtResource("1_lgsfs")
 
 [node name="Banner" type="TextureRect" parent="." unique_id=461186591]
+custom_minimum_size = Vector2(0, 70)
 layout_mode = 2
+size_flags_vertical = 0
+texture = ExtResource("2_j2g1i")
+stretch_mode = 6
 
 [node name="Content" type="VBoxContainer" parent="." unique_id=857845137]
 layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="Control" type="Control" parent="Content" unique_id=1388972303]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
 
 [node name="Icon" type="TextureRect" parent="Content" unique_id=644203526]
+custom_minimum_size = Vector2(0, 110)
 layout_mode = 2
+texture = ExtResource("3_s36wo")
+stretch_mode = 5
 
 [node name="Name" type="Label" parent="Content" unique_id=83845825]
 layout_mode = 2
-text = "PLACEHOLDER"
+theme = ExtResource("4_j2g1i")
+text = "PLACEHOLDER NAME"
+horizontal_alignment = 1
 
 [node name="Description" type="Label" parent="Content" unique_id=743775865]
 layout_mode = 2
-text = "placeholder"
+theme = ExtResource("4_j2g1i")
+theme_override_colors/font_color = Color(0.5743278, 0.5743278, 0.5743278, 1)
+text = "placeholder desc"
+horizontal_alignment = 1
+
+[node name="Control2" type="Control" parent="Content" unique_id=516938128]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
 
 [node name="Recommendation" type="Label" parent="Content" unique_id=1801504460]
 layout_mode = 2
-text = "based on your profile"
+theme = ExtResource("4_j2g1i")
+theme_override_colors/font_color = Color(0.6201667, 0.62016684, 0.6201667, 1)
+theme_override_font_sizes/font_size = 12
+text = "Based on your profile"
+horizontal_alignment = 1
 
 [node name="ConnectButton" type="TextureButton" parent="Content" unique_id=1316330146]
 layout_mode = 2
+size_flags_vertical = 3
 action_mode = 0
+texture_normal = ExtResource("5_gbpc0")
+texture_pressed = ExtResource("6_081lq")
+texture_disabled = ExtResource("6_081lq")
+texture_focused = ExtResource("6_081lq")
+stretch_mode = 3
 
 [connection signal="pressed" from="Content/ConnectButton" to="." method="_on_connect_button_pressed"]
