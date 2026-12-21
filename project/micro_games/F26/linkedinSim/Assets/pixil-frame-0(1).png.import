@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://vivxbkg80kbt"
-path="res://.godot/imported/pixil-frame-0.png-59b8f99a10e6d9719ad69abc797e7447.ctex"
+uid="uid://cgyp22wak0qcb"
+path="res://.godot/imported/pixil-frame-0(1).png-0d15e428d5c20e7bd3ed7a75f602b376.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/pixil-frame-0.png"
-dest_files=["res://.godot/imported/pixil-frame-0.png-59b8f99a10e6d9719ad69abc797e7447.ctex"]
+source_file="res://micro_games/F26/linkedinSim/Assets/pixil-frame-0(1).png"
+dest_files=["res://.godot/imported/pixil-frame-0(1).png-0d15e428d5c20e7bd3ed7a75f602b376.ctex"]
 
 [params]
 
