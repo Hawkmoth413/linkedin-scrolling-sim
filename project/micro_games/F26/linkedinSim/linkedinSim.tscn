@@ -1,37 +1,78 @@
 [gd_scene format=3 uid="uid://81cojsshd5lf"]
 
 [ext_resource type="Script" uid="uid://bg1eopso4yotf" path="res://micro_games/F26/linkedinSim/linkedinSim.gd" id="1_kk02s"]
+[ext_resource type="Script" uid="uid://b1r32ewdssl38" path="res://main/micro_game_interface/run_data.gd" id="2_ncw8d"]
+[ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="2_vc53t"]
+[ext_resource type="FontFile" uid="uid://k63t7wblivm1" path="res://shared/fonts/BoldsPixels.ttf" id="3_i8a3t"]
+
+[sub_resource type="Resource" id="Resource_ncw8d"]
+script = ExtResource("2_ncw8d")
+metadata/_custom_type_script = "uid://b1r32ewdssl38"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q2axy"]
+content_margin_left = 20.0
+content_margin_top = 5.0
+content_margin_right = 20.0
+content_margin_bottom = 5.0
+bg_color = Color(0.77546895, 0.9657716, 0.95534116, 1)
 
 [node name="Main" type="CanvasLayer" unique_id=1425625604]
 script = ExtResource("1_kk02s")
+post_game_time = 0.3
+lose_on_timeout = true
+run_data = SubResource("Resource_ncw8d")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=702140046]
+z_index = -5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="PhoneUI" type="ScrollContainer" parent="." unique_id=899335010]
 custom_minimum_size = Vector2(400, 500)
 custom_maximum_size = Vector2(400, 500)
-anchors_preset = 8
-anchor_left = 0.5
+anchors_preset = 4
 anchor_top = 0.5
-anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
+offset_left = 613.0
+offset_top = -250.0
+offset_right = 1013.0
+offset_bottom = 250.0
 grow_vertical = 2
 
 [node name="ScrollList" type="VBoxContainer" parent="PhoneUI" unique_id=1455206565]
 layout_mode = 2
 alignment = 1
 
-[node name="Label" type="Label" parent="." unique_id=395719785]
-anchors_preset = -1
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=39912680]
+anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -114.0
-offset_top = 30.0
-offset_right = -50.0
-offset_bottom = 23.0
+offset_left = -1061.0
+offset_top = 252.0
+offset_right = -705.0
+offset_bottom = 377.0
 grow_horizontal = 0
-theme_override_font_sizes/font_size = 48
-text = "Connections: 0"
+theme_override_styles/panel = SubResource("StyleBoxFlat_q2axy")
+
+[node name="Label" type="Label" parent="PanelContainer" unique_id=395719785]
+layout_mode = 2
+theme = ExtResource("2_vc53t")
+theme_override_colors/font_color = Color(0.00069389754, 0.00069389766, 0.0006938976, 1)
+theme_override_fonts/font = ExtResource("3_i8a3t")
+theme_override_font_sizes/font_size = 64
+text = "Connections
+"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=1206233252]
+offset_left = 217.0
+offset_top = 316.0
+offset_right = 317.0
+offset_bottom = 372.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_i8a3t")
+theme_override_font_sizes/font_size = 64
+text = "0/0"
