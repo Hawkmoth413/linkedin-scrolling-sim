@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="StringList" format=3 uid="uid://brq4dr7ibu31t"]
+
+[ext_resource type="Script" uid="uid://dlkj0smx8knar" path="res://micro_games/F26/linkedinSim/string_list.gd" id="1_s01rs"]
+
+[resource]
+script = ExtResource("1_s01rs")
+strings = Array[String](["John Doe", "Big Chungus", "Jason ", "Garthunk ", "Almighty Destroyer of Worlds"])
+metadata/_custom_type_script = "uid://dlkj0smx8knar"

@@ -2,16 +2,18 @@ extends PanelContainer
 
 signal button_pressed
 
-@onready var connect_button: TextureButton = $Content/ConnectButton
-@onready var icon_label: TextureRect = $Content/Icon
-@onready var name_label: Label = $Content/Name
-@onready var description_label: Label = $Content/Description
+@onready var connect_button: TextureButton = $VSplitContainer/VBoxContainer/ConnectButton
+@onready var icon_label: TextureRect = $VSplitContainer/Content/Icon
+@onready var name_label: Label = $VSplitContainer/Content/Name
+@onready var description_label: Label = $VSplitContainer/Content/Description
 
 @export var username: String = ""
 @export var description: String = ""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	name_label.text = username
+	description_label.text = description
 	connect_button.mouse_filter = Control.MOUSE_FILTER_STOP
 
 

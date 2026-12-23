@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://camef8npcgq58"]
+
+[ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="2_psm8v"]
+
+[sub_resource type="GDScript" id="GDScript_6w0br"]
+script/source = "extends Control
+
+var header : String = \"\"
+
+
+func _ready():
+	$VBoxContainer/Label.text = header
+
+func add_children(child):
+	$VBoxContainer.add_child(child)
+"
+
+[node name="Section" type="Control" unique_id=1705977141]
+layout_mode = 3
+anchors_preset = 0
+size_flags_horizontal = 3
+size_flags_vertical = 4
+script = SubResource("GDScript_6w0br")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1088513880]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1438991515]
+layout_mode = 1
+offset_right = 1.0
+offset_bottom = 24.0
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1149899082]
+layout_mode = 2
+theme = ExtResource("2_psm8v")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 16
+text = "BLEEEEEEE"

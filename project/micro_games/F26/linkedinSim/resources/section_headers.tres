@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="SectionHeader" format=3 uid="uid://ccqt62dvl84mr"]
+
+[ext_resource type="Script" uid="uid://cbm3wpwf561ms" path="res://micro_games/F26/linkedinSim/section_headers.gd" id="1_xqlx7"]
+
+[resource]
+script = ExtResource("1_xqlx7")
+headers = Array[String](["Popular on Linkedin", "People you may know based on your recent activity", "Suggestions for you", "Keep scrolling..."])

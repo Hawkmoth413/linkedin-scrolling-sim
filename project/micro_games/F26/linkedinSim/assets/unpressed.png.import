@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5l8sylg4rccl"
-path="res://.godot/imported/pressed.png-ba9edcf7d470d8ceea427ca2e2e5085d.ctex"
+uid="uid://30h8b2va8hja"
+path="res://.godot/imported/unpressed.png-f8668aa7b805fd61d5ac72e252e02591.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/pressed.png"
-dest_files=["res://.godot/imported/pressed.png-ba9edcf7d470d8ceea427ca2e2e5085d.ctex"]
+source_file="res://micro_games/F26/linkedinSim/assets/unpressed.png"
+dest_files=["res://.godot/imported/unpressed.png-f8668aa7b805fd61d5ac72e252e02591.ctex"]
 
 [params]
 
