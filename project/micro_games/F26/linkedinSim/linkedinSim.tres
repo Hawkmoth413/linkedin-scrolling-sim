@@ -5,8 +5,10 @@
 
 [resource]
 script = ExtResource("1_o5yd0")
-title = "Newgame2"
-authors = "Me"
-description = "something or rather"
+title = "Linkden Simulator"
+authors = "Nathaniel, Shuming"
+description = "Get as many connections as you can!"
+instruction = "Connect Connect Connect!"
 game_scene = ExtResource("1_htvyl")
+control_format = 0
 metadata/_custom_type_script = "uid://dciiueikp53p7"
