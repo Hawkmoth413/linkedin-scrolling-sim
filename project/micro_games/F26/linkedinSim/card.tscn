@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dp3m7tkhp0yfu"]
 
 [ext_resource type="Script" uid="uid://5wm6vn1jheip" path="res://micro_games/F26/linkedinSim/card.gd" id="1_lgsfs"]
-[ext_resource type="Texture2D" uid="uid://cgyp22wak0qcb" path="res://micro_games/F26/linkedinSim/Assets/pixil-frame-0(1).png" id="2_j2g1i"]
-[ext_resource type="Texture2D" uid="uid://vivxbkg80kbt" path="res://micro_games/F26/linkedinSim/Assets/pixil-frame-0.png" id="3_s36wo"]
+[ext_resource type="Texture2D" uid="uid://c0gfsvy2dql6u" path="res://micro_games/F26/linkedinSim/Assets/backgrounds/backgroundOne.png" id="2_s36wo"]
+[ext_resource type="Texture2D" uid="uid://dtcct5cmy1np7" path="res://micro_games/F26/linkedinSim/Assets/icons/iconOne.png" id="3_gjia0"]
 [ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="4_j2g1i"]
 [ext_resource type="Texture2D" uid="uid://d2akep5d14tb6" path="res://micro_games/F26/linkedinSim/Assets/button/button unpressed better.png" id="5_s36wo"]
 [ext_resource type="Texture2D" uid="uid://vflu4mejvye5" path="res://micro_games/F26/linkedinSim/Assets/button/button pressed better.png" id="6_gjia0"]
@@ -45,7 +45,7 @@ script = ExtResource("1_lgsfs")
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 size_flags_vertical = 0
-texture = ExtResource("2_j2g1i")
+texture = ExtResource("2_s36wo")
 stretch_mode = 6
 
 [node name="VSplitContainer" type="VSplitContainer" parent="." unique_id=495230840]
@@ -69,7 +69,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_8n1gp")
 
 [node name="Icon" type="TextureRect" parent="VSplitContainer/Content/PanelContainer" unique_id=644203526]
 layout_mode = 2
-texture = ExtResource("3_s36wo")
+texture = ExtResource("3_gjia0")
 expand_mode = 5
 stretch_mode = 6
 
