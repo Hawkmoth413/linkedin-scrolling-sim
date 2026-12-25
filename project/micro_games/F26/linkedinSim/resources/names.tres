@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_s01rs")
-strings = Array[String](["John Doe", "Big Chungus", "Jason ", "Garthunk ", "Almighty Destroyer of Worlds", "Karlson", "Mini Man", "STEVE.", "Hero Brian", "John Frontend", "Jane Backend", "Jeremiah Full-Stack", "Monochrome Angel"])
+strings = Array[String](["John Doe", "Big Chungus", "Jason ", "Garthunk ", "Almighty Destroyer of Worlds", "Karlson", "Mini Man", "STEVE.", "Hero Brian", "John Frontend", "Jane Backend", "Jeremiah Full-Stack", "Monochrome Angel", "John Rock"])
 metadata/_custom_type_script = "uid://dlkj0smx8knar"

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ch5i3nnm355we"
-path="res://.godot/imported/IconTen.png-a41a9a9e1269bdf1c94f07d822168dd2.ctex"
+path="res://.godot/imported/IconTen.png-3d89060bd000e309c066ca83e6e7647f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/Assets/icons/IconTen.png"
-dest_files=["res://.godot/imported/IconTen.png-a41a9a9e1269bdf1c94f07d822168dd2.ctex"]
+source_file="res://micro_games/F26/linkedinSim/assets/icons/IconTen.png"
+dest_files=["res://.godot/imported/IconTen.png-3d89060bd000e309c066ca83e6e7647f.ctex"]
 
 [params]
 

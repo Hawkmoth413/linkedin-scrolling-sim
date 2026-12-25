@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0gfsvy2dql6u"
-path="res://.godot/imported/backgroundOne.png-e4c323fd6dc435ed2048db0c15e2e2b9.ctex"
+path="res://.godot/imported/backgroundOne.png-97458830e946d347dc3984872fc74621.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/Assets/banners/backgroundOne.png"
-dest_files=["res://.godot/imported/backgroundOne.png-e4c323fd6dc435ed2048db0c15e2e2b9.ctex"]
+source_file="res://micro_games/F26/linkedinSim/assets/banners/backgroundOne.png"
+dest_files=["res://.godot/imported/backgroundOne.png-97458830e946d347dc3984872fc74621.ctex"]
 
 [params]
 

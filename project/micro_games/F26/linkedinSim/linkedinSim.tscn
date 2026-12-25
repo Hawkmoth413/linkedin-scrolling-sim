@@ -9,8 +9,8 @@
 [ext_resource type="Resource" uid="uid://bylnyo4tibg6j" path="res://micro_games/F26/linkedinSim/resources/descriptions.tres" id="4_v4p4o"]
 [ext_resource type="Resource" uid="uid://4rnsgt2tyxoy" path="res://micro_games/F26/linkedinSim/resources/icon_paths.tres" id="5_uje73"]
 [ext_resource type="Resource" uid="uid://bk02ieb8277ji" path="res://micro_games/F26/linkedinSim/resources/banner_paths.tres" id="6_f7jv3"]
-[ext_resource type="Texture2D" uid="uid://deiaxpqbgdxb5" path="res://micro_games/F26/linkedinSim/Assets/updatedphoneframe.png" id="6_v4p4o"]
-[ext_resource type="AudioStream" uid="uid://bxcf75y1fj806" path="res://micro_games/F26/linkedinSim/Assets/467951__benzix2__ui-button-click.ogg" id="9_v4p4o"]
+[ext_resource type="Texture2D" uid="uid://deiaxpqbgdxb5" path="res://micro_games/F26/linkedinSim/assets/updatedphoneframe.png" id="6_v4p4o"]
+[ext_resource type="AudioStream" uid="uid://bxcf75y1fj806" path="res://micro_games/F26/linkedinSim/assets/467951__benzix2__ui-button-click.ogg" id="9_v4p4o"]
 
 [sub_resource type="Resource" id="Resource_ncw8d"]
 script = ExtResource("2_ncw8d")
