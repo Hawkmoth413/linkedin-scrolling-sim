@@ -7,6 +7,8 @@
 [ext_resource type="Resource" uid="uid://brq4dr7ibu31t" path="res://micro_games/F26/linkedinSim/resources/names.tres" id="3_5emm0"]
 [ext_resource type="FontFile" uid="uid://k63t7wblivm1" path="res://shared/fonts/BoldsPixels.ttf" id="3_i8a3t"]
 [ext_resource type="Resource" uid="uid://bylnyo4tibg6j" path="res://micro_games/F26/linkedinSim/resources/descriptions.tres" id="4_v4p4o"]
+[ext_resource type="Resource" uid="uid://4rnsgt2tyxoy" path="res://micro_games/F26/linkedinSim/resources/icon_paths.tres" id="5_uje73"]
+[ext_resource type="Resource" uid="uid://bk02ieb8277ji" path="res://micro_games/F26/linkedinSim/resources/banner_paths.tres" id="6_f7jv3"]
 [ext_resource type="Texture2D" uid="uid://deiaxpqbgdxb5" path="res://micro_games/F26/linkedinSim/Assets/updatedphoneframe.png" id="6_v4p4o"]
 [ext_resource type="AudioStream" uid="uid://bxcf75y1fj806" path="res://micro_games/F26/linkedinSim/Assets/467951__benzix2__ui-button-click.ogg" id="9_v4p4o"]
 
@@ -33,6 +35,8 @@ script = ExtResource("1_kk02s")
 section_headers = ExtResource("2_onmr7")
 names = ExtResource("3_5emm0")
 descriptions = ExtResource("4_v4p4o")
+icons = ExtResource("5_uje73")
+banners = ExtResource("6_f7jv3")
 post_game_time = 0.3
 lose_on_timeout = true
 run_data = SubResource("Resource_ncw8d")

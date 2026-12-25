@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="StringList" format=3 uid="uid://4rnsgt2tyxoy"]
+
+[ext_resource type="Script" uid="uid://dlkj0smx8knar" path="res://micro_games/F26/linkedinSim/string_list.gd" id="1_abbqu"]
+
+[resource]
+script = ExtResource("1_abbqu")
+strings = Array[String](["res://micro_games/F26/linkedinSim/Assets/icons/iconOne.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconTwo.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconThree.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconFour.png", "res://micro_games/F26/linkedinSim/Assets/icons/IconFive.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconSix.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconSeven.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconEight.png", "res://micro_games/F26/linkedinSim/Assets/icons/iconNine.png", "res://micro_games/F26/linkedinSim/Assets/icons/IconTen.png"])
+metadata/_custom_type_script = "uid://dlkj0smx8knar"

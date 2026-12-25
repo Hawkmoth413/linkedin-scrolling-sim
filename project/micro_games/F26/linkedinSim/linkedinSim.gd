@@ -9,13 +9,15 @@ const panel_height = 200
 @export var section_headers : SectionHeader
 @export var names : StringList
 @export var descriptions : StringList
-@export var icons : Resource
-@export var banners : Resource
+@export var icons : StringList
+@export var banners : StringList
 
 var text_theme = preload("uid://b71o4gdqvi4cv")
 var last_header : String = ""
 var last_name : String  = ""
 var last_desc : String  = ""
+var last_icon : String = ""
+var last_banner : String = ""
 
 var first = true
 
@@ -109,7 +111,17 @@ func generate_row(card_count: int) -> void:
 		last_desc = desc
 		card.description = desc
 		
+		var icon = icons.strings.pick_random()
+		while icon == last_icon:
+			icon = icons.strings.pick_random()
+		last_icon = icon
+		card.icon_image_path = icon
 		
+		var banner = banners.strings.pick_random()
+		while banner == last_banner:
+			banner = banners.strings.pick_random()
+		last_banner = banner
+		card.banner_image_path = banner
 		iconHolder.add_child(card) # this is a test 
 	iconHolder.add_child(Control.new())
 	iconHolder.alignment = BoxContainer.ALIGNMENT_CENTER

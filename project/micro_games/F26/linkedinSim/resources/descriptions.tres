@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_m36l8")
-strings = Array[String](["Evil Mastermind", "Unemployed", "Pro Crastinator", "Play Countershot Go with me", "Bingus", "Not Shifty or Drifty", "Splatting Colors", "Crypto Fisher", "Living Lantern", "UW GDC Member", "UW FGC Member", "Death, Destroyer of Worlds", "Chef ", "Hire me plz"])
+strings = Array[String](["Evil Mastermind", "Unemployed", "Pro Crastinator", "Play Countershot Go with me", "Bingus", "Not Shifty or Drifty", "Splatting Colors", "Crypto Fisher", "Living Lantern", "UW GDC Member", "UW FGC Member", "Death, Destroyer of Worlds", "Just A Guy Who Cooks", "hire me plz", "Climbing Towers", "Swapping Colors"])
 metadata/_custom_type_script = "uid://dlkj0smx8knar"
