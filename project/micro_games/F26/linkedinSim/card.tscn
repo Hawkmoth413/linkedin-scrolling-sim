@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://dp3m7tkhp0yfu"]
 
 [ext_resource type="Script" uid="uid://5wm6vn1jheip" path="res://micro_games/F26/linkedinSim/card.gd" id="1_lgsfs"]
-[ext_resource type="Texture2D" uid="uid://cgyp22wak0qcb" path="res://micro_games/F26/linkedinSim/assets/pixil-frame-0(1).png" id="2_j2g1i"]
-[ext_resource type="Texture2D" uid="uid://vivxbkg80kbt" path="res://micro_games/F26/linkedinSim/assets/pixil-frame-0.png" id="3_s36wo"]
+[ext_resource type="Texture2D" uid="uid://cgyp22wak0qcb" path="res://micro_games/F26/linkedinSim/Assets/pixil-frame-0(1).png" id="2_j2g1i"]
+[ext_resource type="Texture2D" uid="uid://vivxbkg80kbt" path="res://micro_games/F26/linkedinSim/Assets/pixil-frame-0.png" id="3_s36wo"]
 [ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="4_j2g1i"]
-[ext_resource type="Texture2D" uid="uid://d2akep5d14tb6" path="res://micro_games/F26/linkedinSim/assets/button/button unpressed better.png" id="5_s36wo"]
-[ext_resource type="Texture2D" uid="uid://vflu4mejvye5" path="res://micro_games/F26/linkedinSim/assets/button/button pressed better.png" id="6_gjia0"]
-[ext_resource type="Texture2D" uid="uid://ct3rw847t5svj" path="res://micro_games/F26/linkedinSim/assets/button/button disabled better.png" id="7_gbpc0"]
+[ext_resource type="Texture2D" uid="uid://d2akep5d14tb6" path="res://micro_games/F26/linkedinSim/Assets/button/button unpressed better.png" id="5_s36wo"]
+[ext_resource type="Texture2D" uid="uid://vflu4mejvye5" path="res://micro_games/F26/linkedinSim/Assets/button/button pressed better.png" id="6_gjia0"]
+[ext_resource type="Texture2D" uid="uid://ct3rw847t5svj" path="res://micro_games/F26/linkedinSim/Assets/button/button disabled better.png" id="7_gbpc0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4klge"]
 content_margin_left = 1.0
