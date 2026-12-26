@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://30h8b2va8hja"
-path="res://.godot/imported/unpressed.png-f8668aa7b805fd61d5ac72e252e02591.ctex"
+path="res://.godot/imported/unpressed.png-4d5f2e777939df526264f639d843e46c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/assets/unpressed.png"
-dest_files=["res://.godot/imported/unpressed.png-f8668aa7b805fd61d5ac72e252e02591.ctex"]
+source_file="res://micro_games/F26/linkedinSim/Assets/unpressed.png"
+dest_files=["res://.godot/imported/unpressed.png-4d5f2e777939df526264f639d843e46c.ctex"]
 
 [params]
 

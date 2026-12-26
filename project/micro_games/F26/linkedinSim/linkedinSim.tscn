@@ -1,19 +1,19 @@
 [gd_scene format=3 uid="uid://81cojsshd5lf"]
 
-[ext_resource type="Script" uid="uid://bg1eopso4yotf" path="res://micro_games/F26/linkedinSim/linkedinSim.gd" id="1_kk02s"]
-[ext_resource type="Script" uid="uid://b1r32ewdssl38" path="res://main/micro_game_interface/run_data.gd" id="2_ncw8d"]
-[ext_resource type="Resource" uid="uid://ccqt62dvl84mr" path="res://micro_games/F26/linkedinSim/resources/section_headers.tres" id="2_onmr7"]
-[ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="2_vc53t"]
-[ext_resource type="Resource" uid="uid://brq4dr7ibu31t" path="res://micro_games/F26/linkedinSim/resources/names.tres" id="3_5emm0"]
-[ext_resource type="FontFile" uid="uid://k63t7wblivm1" path="res://shared/fonts/BoldsPixels.ttf" id="3_i8a3t"]
-[ext_resource type="Resource" uid="uid://bylnyo4tibg6j" path="res://micro_games/F26/linkedinSim/resources/descriptions.tres" id="4_v4p4o"]
-[ext_resource type="Resource" uid="uid://4rnsgt2tyxoy" path="res://micro_games/F26/linkedinSim/resources/icon_paths.tres" id="5_uje73"]
-[ext_resource type="Resource" uid="uid://bk02ieb8277ji" path="res://micro_games/F26/linkedinSim/resources/banner_paths.tres" id="6_f7jv3"]
-[ext_resource type="Texture2D" uid="uid://deiaxpqbgdxb5" path="res://micro_games/F26/linkedinSim/assets/updatedphoneframe.png" id="6_v4p4o"]
-[ext_resource type="AudioStream" uid="uid://bxcf75y1fj806" path="res://micro_games/F26/linkedinSim/assets/467951__benzix2__ui-button-click.ogg" id="9_v4p4o"]
+[ext_resource type="Script" uid="uid://bg1eopso4yotf" path="res://micro_games/F26/linkedinSim/linkedinSim.gd" id="1_abvyn"]
+[ext_resource type="Resource" uid="uid://ccqt62dvl84mr" path="res://micro_games/F26/linkedinSim/resources/section_headers.tres" id="2_ssc1f"]
+[ext_resource type="Resource" uid="uid://brq4dr7ibu31t" path="res://micro_games/F26/linkedinSim/resources/names.tres" id="3_fuj7f"]
+[ext_resource type="Resource" uid="uid://bylnyo4tibg6j" path="res://micro_games/F26/linkedinSim/resources/descriptions.tres" id="4_4y2cu"]
+[ext_resource type="Resource" uid="uid://4rnsgt2tyxoy" path="res://micro_games/F26/linkedinSim/resources/icon_paths.tres" id="5_8vesk"]
+[ext_resource type="Resource" uid="uid://bk02ieb8277ji" path="res://micro_games/F26/linkedinSim/resources/banner_paths.tres" id="6_034lo"]
+[ext_resource type="Script" uid="uid://b1r32ewdssl38" path="res://main/micro_game_interface/run_data.gd" id="7_6wk25"]
+[ext_resource type="Texture2D" uid="uid://deiaxpqbgdxb5" path="res://micro_games/F26/linkedinSim/Assets/updatedphoneframe.png" id="8_en2j2"]
+[ext_resource type="Theme" uid="uid://b71o4gdqvi4cv" path="res://micro_games/F26/linkedinSim/label_font_theme.tres" id="9_4gd6m"]
+[ext_resource type="FontFile" uid="uid://k63t7wblivm1" path="res://shared/fonts/BoldsPixels.ttf" id="10_eeacl"]
+[ext_resource type="AudioStream" uid="uid://bxcf75y1fj806" path="res://micro_games/F26/linkedinSim/Assets/467951__benzix2__ui-button-click.ogg" id="11_wvsdy"]
 
 [sub_resource type="Resource" id="Resource_ncw8d"]
-script = ExtResource("2_ncw8d")
+script = ExtResource("7_6wk25")
 metadata/_custom_type_script = "uid://b1r32ewdssl38"
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5emm0"]
@@ -21,7 +21,7 @@ content_margin_left = 8.0
 content_margin_top = 10.0
 content_margin_right = 5.0
 content_margin_bottom = 10.0
-texture = ExtResource("6_v4p4o")
+texture = ExtResource("8_en2j2")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q2axy"]
 content_margin_left = 20.0
@@ -31,12 +31,12 @@ content_margin_bottom = 5.0
 bg_color = Color(0.77546895, 0.9657716, 0.95534116, 1)
 
 [node name="Main" type="CanvasLayer" unique_id=1425625604]
-script = ExtResource("1_kk02s")
-section_headers = ExtResource("2_onmr7")
-names = ExtResource("3_5emm0")
-descriptions = ExtResource("4_v4p4o")
-icons = ExtResource("5_uje73")
-banners = ExtResource("6_f7jv3")
+script = ExtResource("1_abvyn")
+section_headers = ExtResource("2_ssc1f")
+names = ExtResource("3_fuj7f")
+descriptions = ExtResource("4_4y2cu")
+icons = ExtResource("5_8vesk")
+banners = ExtResource("6_034lo")
 post_game_time = 0.3
 lose_on_timeout = true
 run_data = SubResource("Resource_ncw8d")
@@ -87,9 +87,9 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_q2axy")
 
 [node name="Label" type="Label" parent="PanelContainer" unique_id=395719785]
 layout_mode = 2
-theme = ExtResource("2_vc53t")
+theme = ExtResource("9_4gd6m")
 theme_override_colors/font_color = Color(0.00069389754, 0.00069389766, 0.0006938976, 1)
-theme_override_fonts/font = ExtResource("3_i8a3t")
+theme_override_fonts/font = ExtResource("10_eeacl")
 theme_override_font_sizes/font_size = 64
 text = "Connections
 "
@@ -101,11 +101,11 @@ offset_top = 282.0
 offset_right = 397.0
 offset_bottom = 338.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_i8a3t")
+theme_override_fonts/font = ExtResource("10_eeacl")
 theme_override_font_sizes/font_size = 64
 text = "0/0"
 horizontal_alignment = 1
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=326275182]
-stream = ExtResource("9_v4p4o")
+stream = ExtResource("11_wvsdy")
 volume_db = -5.0

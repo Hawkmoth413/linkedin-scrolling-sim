@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vflu4mejvye5"
-path="res://.godot/imported/button pressed better.png-8a8a768ef7f5bb76dbe630f9d932f342.ctex"
+path="res://.godot/imported/button pressed better.png-e7dbec0cd35e8b666e191258ccf59d50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/assets/button/button pressed better.png"
-dest_files=["res://.godot/imported/button pressed better.png-8a8a768ef7f5bb76dbe630f9d932f342.ctex"]
+source_file="res://micro_games/F26/linkedinSim/Assets/button/button pressed better.png"
+dest_files=["res://.godot/imported/button pressed better.png-e7dbec0cd35e8b666e191258ccf59d50.ctex"]
 
 [params]
 
