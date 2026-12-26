@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://bvk3qvd2bwg6v"
-path="res://.godot/imported/SourceSans3-VariableFont_wght.ttf-1638c9933d26946c83766eba31f9f2f5.fontdata"
+path="res://.godot/imported/SourceSans3-VariableFont_wght.ttf-e9c784a088c7a31ed447f4c14fa51731.fontdata"
 
 [deps]
 
-source_file="res://micro_games/F26/linkedinSim/Assets/SourceSans3-VariableFont_wght.ttf"
-dest_files=["res://.godot/imported/SourceSans3-VariableFont_wght.ttf-1638c9933d26946c83766eba31f9f2f5.fontdata"]
+source_file="res://micro_games/F26/linkedinSim/assets/SourceSans3-VariableFont_wght.ttf"
+dest_files=["res://.godot/imported/SourceSans3-VariableFont_wght.ttf-e9c784a088c7a31ed447f4c14fa51731.fontdata"]
 
 [params]
 
