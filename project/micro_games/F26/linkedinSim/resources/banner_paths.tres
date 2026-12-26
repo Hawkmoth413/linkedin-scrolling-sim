@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_nusoy")
-strings = Array[String](["res://micro_games/F26/linkedinSim/Assets/banners/backgroundOne.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundTwo.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundThree.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundFour.png"])
+strings = Array[String](["res://micro_games/F26/linkedinSim/Assets/banners/backgroundOne.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundTwo.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundThree.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundFour.png", "res://micro_games/F26/linkedinSim/Assets/banners/backgroundFive.png", "res://micro_games/F26/linkedinSim/Assets/banners/BackgroundSix.png", "res://micro_games/F26/linkedinSim/Assets/banners/BackgroundSeven.png", "res://micro_games/F26/linkedinSim/Assets/banners/BackgroundEight.png", "res://micro_games/F26/linkedinSim/Assets/banners/BackgroundNine.png", "res://micro_games/F26/linkedinSim/Assets/banners/BackgroundTen.png"])
 metadata/_custom_type_script = "uid://dlkj0smx8knar"
